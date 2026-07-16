@@ -1,0 +1,2 @@
+# SIGED-certificado-secundaria-autenticacion-ROAS980402MGTDRN00
+ROAS980402MGTDRN00
